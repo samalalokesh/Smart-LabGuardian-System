@@ -1,9 +1,5 @@
 # 🔒 Smart Lab Guardian
 
-> An Intelligent Laboratory Security and Automation System based on the LPC2148 ARM7 Microcontroller.
-
-![Project Banner](images/project_setup.jpg)
-
 ---
 
 ## 📖 Overview
@@ -47,7 +43,7 @@ The Smart Lab Guardian system consists of several input modules connected to the
 
 ## 1️⃣ LPC2148 ARM7 Microcontroller
 
-<img src="images/lpc2148.jpg" width="350"/>
+<img src="images/lpc2148.jpg" />
 
 ### Role
 The LPC2148 serves as the central controller that coordinates all operations within the system.
@@ -65,7 +61,7 @@ The LPC2148 serves as the central controller that coordinates all operations wit
 
 ## 2️⃣ 4×4 Matrix Keypad
 
-<img src="images/keypad.jpg" width="250"/>
+<img src="images/keypad.jpg" />
 
 ### Purpose
 
@@ -84,8 +80,6 @@ Used for:
 
 ## 3️⃣ RTC Module
 
-<img src="images/rtc_image.png"/>
-
 ### Purpose
 
 Maintains accurate date and time information.
@@ -100,7 +94,7 @@ Maintains accurate date and time information.
 
 ## 4️⃣ TSOP1738 IR Receiver
 
-<img src="images/tsop1738_image.png" width="250"/>
+<img src="images/tsop1738_image.png" />
 
 ### Purpose
 
@@ -115,7 +109,7 @@ Receives commands from the IR Remote Control.
 
 ## 5️⃣ IR Remote Control
 
-<img src="images/remote_image.jpg" width="250"/>
+<img src="images/remote_image.jpg" />
 
 ### Functionality
 
@@ -127,7 +121,7 @@ Receives commands from the IR Remote Control.
 
 ## 6️⃣ 16×2 LCD Display
 
-<img src="images/lcd.png" width="350"/>
+<img src="images/lcd.png" />
 
 ### Purpose
 
@@ -142,7 +136,7 @@ Displays:
 
 ## 8️⃣ Buzzer
 
-<img src="images/buzzer_image.jpg" width="200"/>
+<img src="images/buzzer_image.jpg" />
 
 ### Purpose
 
@@ -156,7 +150,7 @@ Provides audible notifications for:
 
 ## 9️⃣ Emergency Switch
 
-<img src="images/push_button.jpg" width="200"/>
+<img src="images/push_button.jpg" />
 
 ### Purpose
 
