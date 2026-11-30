@@ -201,7 +201,7 @@ IR Remote Commands
 
 # 📸 Hardware Prototype
 
-![Prototype](images/project_setup.jpg)
+![Prototype](images/Total_pin.png)
 
 The complete Smart Lab Guardian prototype demonstrating integrated laboratory access control, automation, and security monitoring.
 
