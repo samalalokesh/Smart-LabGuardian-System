@@ -84,7 +84,7 @@ Used for:
 
 ## 3️⃣ RTC Module
 
-<img src="images/rtc.jpg" width="250"/>
+<img src="images/rtc_image.html" width="250"/>
 
 ### Purpose
 
@@ -100,7 +100,7 @@ Maintains accurate date and time information.
 
 ## 4️⃣ TSOP1738 IR Receiver
 
-<img src="images/tsop1738.jpg" width="250"/>
+<img src="images/tsop1738_image.jpg" width="250"/>
 
 ### Purpose
 
@@ -115,7 +115,7 @@ Receives commands from the IR Remote Control.
 
 ## 5️⃣ IR Remote Control
 
-<img src="images/remote.jpg" width="250"/>
+<img src="images/remote_image.jpg" width="250"/>
 
 ### Functionality
 
@@ -127,7 +127,7 @@ Receives commands from the IR Remote Control.
 
 ## 6️⃣ 16×2 LCD Display
 
-<img src="images/lcd.jpg" width="350"/>
+<img src="images/lcd.png" width="350"/>
 
 ### Purpose
 
@@ -142,7 +142,7 @@ Displays:
 
 ## 8️⃣ Buzzer
 
-<img src="images/buzzer.jpg" width="200"/>
+<img src="images/buzzer_image.jpg" width="200"/>
 
 ### Purpose
 
@@ -156,7 +156,7 @@ Provides audible notifications for:
 
 ## 9️⃣ Emergency Switch
 
-<img src="images/emergency_switch.jpg" width="200"/>
+<img src="images/push_button.jpg" width="200"/>
 
 ### Purpose
 
