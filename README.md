@@ -100,7 +100,7 @@ Maintains accurate date and time information.
 
 ## 4️⃣ TSOP1738 IR Receiver
 
-<img src="images/tsop1738_image.jpg" width="250"/>
+<img src="images/tsop1738_image.png" width="250"/>
 
 ### Purpose
 
