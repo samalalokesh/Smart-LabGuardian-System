@@ -84,7 +84,7 @@ Used for:
 
 ## 3️⃣ RTC Module
 
-<img src="images/rtc_image.html"/>
+<img src="images/rtc_image.png"/>
 
 ### Purpose
 
