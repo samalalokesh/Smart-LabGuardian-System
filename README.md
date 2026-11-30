@@ -223,7 +223,6 @@ The complete Smart Lab Guardian prototype demonstrating integrated laboratory ac
 | RTC | Real-Time Clock Module |
 | IR Receiver | TSOP1738 |
 | Alarm | Piezo Buzzer |
-| Control Unit | Relay Driver Circuit |
 | Remote Control | Infrared Remote |
 
 ---
