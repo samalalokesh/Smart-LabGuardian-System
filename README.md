@@ -37,8 +37,7 @@ The project utilizes the LPC2148 ARM7 microcontroller as the central processing 
 # 🏗️ System Architecture
 
 ## Block Diagram
-
-<img src="images/Block Diagram.jpg" width="350"/>
+![Project Banner](images/block_diagram.png)
 
 The Smart Lab Guardian system consists of several input modules connected to the LPC2148 microcontroller, which processes user commands and controls laboratory devices through output modules.
 
