@@ -43,7 +43,7 @@ The Smart Lab Guardian system consists of several input modules connected to the
 
 ## 1️⃣ LPC2148 ARM7 Microcontroller
 
-<img src="images/lpc2148.jpg" />
+<img src="images/lpc2148.jpeg" />
 
 ### Role
 The LPC2148 serves as the central controller that coordinates all operations within the system.
